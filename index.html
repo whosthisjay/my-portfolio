@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jay Parmar — Java Backend &amp; Full Stack Developer | IntelliJ IDEA Portfolio</title>
+  <meta name="description" content="IntelliJ IDEA-inspired portfolio of Jay Parmar, Java Backend &amp; Full Stack Developer from Ahmedabad, Gujarat specializing in Java 8/17, Spring Boot, Microservices, Hibernate, Angular, Redis, Kafka, RabbitMQ, and Docker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FC801D'/%3E%3Cstop offset='45%25' stop-color='%23FE2857'/%3E%3Cstop offset='100%25' stop-color='%23087CFA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='12' fill='url(%23g)'/%3E%3Crect x='11' y='11' width='42' height='42' rx='4' fill='%23000'/%3E%3Ctext x='17' y='36' fill='%23fff' font-family='monospace' font-weight='700' font-size='20'%3EJP%3C/text%3E%3Crect x='17' y='43' width='16' height='3.5' fill='%23fff'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="ide-shell" id="ideShell">
+    <!-- Top Main Toolbar -->
+    <header class="ide-toolbar" role="banner">
+      <div class="toolbar-left">
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" title="Toggle Project Explorer" aria-label="Toggle Project Explorer">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </button>
+
+        <div class="traffic-lights" aria-hidden="true">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+
+        <button class="project-badge-btn" id="projectHomeBtn" title="Open PortfolioApplication.java">
+          <span class="ij-mini-logo" aria-hidden="true">JP</span>
+          <span class="project-title">jay-parmar-portfolio</span>
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <button class="toolbar-chip branch-chip" id="gitBranchBtn" title="View Git Career Timeline">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><circle cx="4.5" cy="3.5" r="1.7" stroke="currentColor" stroke-width="1.3"/><circle cx="4.5" cy="12.5" r="1.7" stroke="currentColor" stroke-width="1.3"/><circle cx="11.5" cy="6" r="1.7" stroke="currentColor" stroke-width="1.3"/><path d="M4.5 5.2v5.6M4.5 8.5c0-2 2.2-2.5 5.3-2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <span>main</span>
+        </button>
+      </div>
+
+      <div class="toolbar-center">
+        <button class="search-trigger" id="searchEverywhereBtn" title="Search Everywhere (Shift+Shift or Ctrl/Cmd+K)">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.4"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <span class="search-placeholder">Search Everywhere...</span>
+          <kbd class="kbd-hint">⇧⇧</kbd>
+        </button>
+      </div>
+
+      <div class="toolbar-right">
+        <div class="run-config-group">
+          <button class="run-config-select" id="runConfigBtn" title="Active Run Configuration: PortfolioApplication (Java 17)">
+            <span class="spring-dot" aria-hidden="true"></span>
+            <span class="run-config-name">PortfolioApplication</span>
+            <span class="java-badge">17</span>
+          </button>
+          <button class="toolbar-action run-btn" id="runAppBtn" title="Run PortfolioApplication.main() (Shift+F10)">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4.5 3L13 8l-8.5 5V3z" fill="currentColor"/></svg>
+          </button>
+          <button class="toolbar-action debug-btn" id="debugAppBtn" title="Inspect Architecture &amp; Resume Summary">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 4.5a2.5 2.5 0 0 1 2.5 2.5v3a2.5 2.5 0 0 1-5 0V7A2.5 2.5 0 0 1 8 4.5z" stroke="currentColor" stroke-width="1.3"/><path d="M6.2 4.5L5.2 2.8M9.8 4.5l1-1.7M3 7h2.5M10.5 7H13M3 10h2.5M10.5 10H13M3.5 12.8l2-1.2M12.5 12.8l-2-1.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <a class="toolbar-resume-btn" id="downloadResumeTopBtn" href="assets/Jay_Parmar_Resume.pdf" download="Jay_Parmar_Resume.pdf" title="Download Jay Parmar Resume (PDF)">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M8 2.5v7.5m0 0l-3-3m3 3l3-3M3 12.8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Resume PDF</span>
+        </a>
+
+        <button class="icon-btn" id="openResumeBtn" title="Open formatted Resume (README.md)">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 2.5h5.2L12.5 5.8V13a.8.8 0 0 1-.8.8H4a.8.8 0 0 1-.8-.8V3.3a.8.8 0 0 1 .8-.8z" stroke="currentColor" stroke-width="1.3"/><path d="M9 2.5v3.5h3.5M5.5 8.5h5M5.5 11h3.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        </button>
+
+        <button class="icon-btn" id="themeToggleBtn" title="Switch Theme (New UI Dark / IntelliJ Light)" aria-label="Toggle theme">
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.3"/><path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M13 9.7A5.3 5.3 0 0 1 6.3 3a5.3 5.3 0 1 0 6.7 6.7z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        </button>
+
+        <button class="avatar-toolbar-btn" id="toolbarAvatarBtn" title="Jay Parmar — About Me">
+          <img src="assets/jay-parmar-avatar.png" alt="Jay Parmar" />
+        </button>
+      </div>
+    </header>
+
+    <!-- Main IDE Body -->
+    <div class="ide-body">
+      <!-- Left Vertical Tool Window Stripe -->
+      <nav class="tool-stripe tool-stripe-left" aria-label="Left Tool Windows">
+        <button class="stripe-btn active" data-left-panel="project" title="Project Explorer (⌘1)">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 4.2c0-.66.54-1.2 1.2-1.2h3l1.4 1.5h5.2c.66 0 1.2.54 1.2 1.2v6.1c0 .66-.54 1.2-1.2 1.2H3.2c-.66 0-1.2-.54-1.2-1.2V4.2z" stroke="currentColor" stroke-width="1.3"/></svg>
+        </button>
+        <button class="stripe-btn" data-left-panel="structure" title="File Structure (⌘7)">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="4" cy="4" r="1.5" stroke="currentColor" stroke-width="1.3"/><rect x="8" y="3" width="5.5" height="2" rx="0.6" fill="currentColor"/><circle cx="6.5" cy="8.5" r="1.5" stroke="currentColor" stroke-width="1.3"/><rect x="9.5" y="7.5" width="4" height="2" rx="0.6" fill="currentColor"/><path d="M4 5.5v7h2.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="8" cy="12.5" r="1.3" stroke="currentColor" stroke-width="1.2"/></svg>
+        </button>
+        <button class="stripe-btn" data-left-panel="services" title="Services &amp; Stack (⌘8)">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 4.5h10M3 8h10M3 11.5h10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="5.5" cy="4.5" r="1.2" fill="#57965C"/><circle cx="10.5" cy="8" r="1.2" fill="#57965C"/><circle cx="6.5" cy="11.5" r="1.2" fill="#3574F0"/></svg>
+        </button>
+        <button class="stripe-btn" data-left-panel="git" title="Git History / Career Timeline (⌘9)">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="4.5" cy="3.5" r="1.6" stroke="currentColor" stroke-width="1.3"/><circle cx="4.5" cy="12.5" r="1.6" stroke="currentColor" stroke-width="1.3"/><circle cx="11.5" cy="6.5" r="1.6" stroke="currentColor" stroke-width="1.3"/><path d="M4.5 5.1v5.8M4.5 9c0-1.6 1.8-2.5 5.4-2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        </button>
+
+        <div class="stripe-spacer"></div>
+
+        <button class="stripe-btn" id="stripeTerminalBtn" title="Terminal">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="10" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M4.7 6.3L7 8l-2.3 1.7M8 10h3.3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="stripe-btn" id="stripeRunBtn" title="Run Console">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4.5 3.2L12.5 8l-8 4.8V3.2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        </button>
+      </nav>
+
+      <!-- Mobile backdrop for drawer -->
+      <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+      <!-- Left Docked Tool Window -->
+      <aside class="left-sidebar" id="leftSidebar" aria-label="Tool Window">
+        <div class="sidebar-header">
+          <span class="sidebar-title" id="sidebarTitle">Project</span>
+          <div class="sidebar-actions">
+            <button class="icon-btn tiny" id="expandAllBtn" title="Expand / Collapse folders">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M5 6.5L8 3.5l3 3M5 9.5l3 3 3-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="icon-btn tiny" id="closeSidebarBtn" title="Hide Tool Window">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="sidebar-content" id="sidebarContent"></div>
+      </aside>
+
+      <!-- Center Column: Editor + Bottom Panel -->
+      <main class="center-column">
+        <!-- Editor Tabs -->
+        <div class="editor-tabs-bar">
+          <div class="tabs-scroll" id="tabsBar" role="tablist" aria-label="Open files"></div>
+          <div class="tabs-actions" id="tabsActions"></div>
+        </div>
+
+        <!-- Editor Breadcrumb Strip -->
+        <div class="editor-breadcrumb" id="editorBreadcrumb"></div>
+
+        <!-- Main Editor Workspace -->
+        <section class="editor-area" id="editorArea" aria-label="Code Editor"></section>
+
+        <!-- Bottom Tool Window (Run / Terminal / Problems / Git Log) -->
+        <section class="bottom-panel collapsed" id="bottomPanel" aria-label="Bottom Tool Window">
+          <div class="bottom-resize-handle" id="bottomResizeHandle" title="Drag to resize"></div>
+          <div class="bottom-header">
+            <div class="bottom-tabs" role="tablist">
+              <button class="bottom-tab" data-bottom-tab="run">
+                <span class="tab-dot green"></span>Run
+              </button>
+              <button class="bottom-tab active" data-bottom-tab="terminal">Terminal</button>
+              <button class="bottom-tab" data-bottom-tab="problems">
+                Problems <span class="count-pill">0</span>
+              </button>
+              <button class="bottom-tab" data-bottom-tab="gitlog">Git</button>
+            </div>
+            <div class="bottom-actions">
+              <button class="icon-btn tiny" id="clearBottomBtn" title="Clear output">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 4.5h10M6 4.5V3h4v1.5M4.5 4.5l.7 8.5h5.6l.7-8.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="icon-btn tiny" id="toggleBottomBtn" title="Expand / Collapse bottom panel">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M4 10l4-4 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="bottom-content" id="bottomContent"></div>
+        </section>
+      </main>
+
+      <!-- Right Docked Tool Window (optional) -->
+      <aside class="right-sidebar collapsed" id="rightSidebar" aria-label="Right Tool Window">
+        <div class="sidebar-header">
+          <span class="sidebar-title" id="rightSidebarTitle">Maven</span>
+          <button class="icon-btn tiny" id="closeRightSidebarBtn" title="Hide">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 8h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="sidebar-content" id="rightSidebarContent"></div>
+      </aside>
+
+      <!-- Right Vertical Tool Window Stripe -->
+      <nav class="tool-stripe tool-stripe-right" aria-label="Right Tool Windows">
+        <button class="stripe-btn" data-right-panel="maven" title="Maven Dependencies">
+          <span class="stripe-vertical-label">Maven</span>
+        </button>
+        <button class="stripe-btn" data-right-panel="database" title="Databases &amp; Redis">
+          <span class="stripe-vertical-label">Database</span>
+        </button>
+        <button class="stripe-btn" data-right-panel="http" title="HTTP Client / Contact API">
+          <span class="stripe-vertical-label">HTTP</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Bottom Status Bar -->
+    <footer class="ide-statusbar" role="contentinfo">
+      <div class="status-left">
+        <button class="status-item" id="statusBranchBtn" title="Active branch">
+          <svg width="11" height="11" viewBox="0 0 16 16" fill="none"><circle cx="4.5" cy="3.5" r="1.7" stroke="currentColor" stroke-width="1.5"/><circle cx="4.5" cy="12.5" r="1.7" stroke="currentColor" stroke-width="1.5"/><circle cx="11.5" cy="6" r="1.7" stroke="currentColor" stroke-width="1.5"/><path d="M4.5 5.2v5.6M4.5 8.5c0-2 2.2-2.5 5.3-2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span>main</span>
+        </button>
+        <span class="status-item status-message" id="statusMessage">Ready — Click ▶ Run or press ⇧⇧ to explore</span>
+      </div>
+      <div class="status-right">
+        <span class="status-item" id="statusCursor">Ln 1, Col 1</span>
+        <span class="status-item hide-sm">UTF-8</span>
+        <span class="status-item hide-sm">LF</span>
+        <span class="status-item hide-sm" id="statusLang">Java 17</span>
+        <span class="status-item hide-sm">4 spaces</span>
+        <button class="status-item status-clickable" id="statusNotifyBtn" title="Portfolio Tips">
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M8 2a4 4 0 0 0-4 4v2.7L2.6 11h10.8L12 8.7V6a4 4 0 0 0-4-4zM6.5 12.5a1.5 1.5 0 0 0 3 0" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Search Everywhere Modal -->
+  <div class="modal-backdrop hidden" id="searchModal" role="dialog" aria-modal="true" aria-label="Search Everywhere">
+    <div class="search-dialog">
+      <div class="search-tabs" id="searchTabs">
+        <button class="search-tab active" data-scope="all">All</button>
+        <button class="search-tab" data-scope="files">Files</button>
+        <button class="search-tab" data-scope="skills">Skills</button>
+        <button class="search-tab" data-scope="actions">Actions</button>
+        <span class="search-esc-hint">Esc to close</span>
+      </div>
+      <div class="search-input-wrap">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <input type="text" id="searchInput" placeholder="Search classes, files, skills (e.g., Kafka, Redis, HSVP, JWT)..." autocomplete="off" />
+      </div>
+      <ul class="search-results" id="searchResults"></ul>
+    </div>
+  </div>
+
+  <!-- Toast Container (IntelliJ Balloon Notifications) -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Dedicated Print Resume Container (only visible when printing) -->
+  <div class="print-resume" id="printResume"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
