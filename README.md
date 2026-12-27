@@ -2,6 +2,8 @@
 
 An interactive developer portfolio designed to look and feel like **IntelliJ IDEA (New UI)**, built for **Jay Parmar** — Java Backend & Full Stack Developer.
 
+**Live Site:** [https://jayparmar-dev.netlify.app/](https://jayparmar-dev.netlify.app/)
+
 ## Features
 - **Authentic IntelliJ IDEA New UI** — Dark (default) & Light themes, Maven/Spring Boot package tree, multi-tab editor, breadcrumbs, live Structure outline, and syntax highlighting.
 - **Interactive Code Navigation** — Click any file in the Project Explorer or underlined class references (`XomicInfotech`, `HsvpEAuctionPortal`, `IdbiAuctionTenderPlatform`, `TechnicalStack`, `ContactController`) to inspect modules.
