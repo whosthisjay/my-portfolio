@@ -33,7 +33,3 @@ npm-debug.log*
 node_modules/
 dist/
 build/
-
-# Unused large source images (keep assets/jay-parmar-avatar.png tracked for the live site)
-Profile.png
-assets/jay-parmar.png
