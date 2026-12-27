@@ -2,7 +2,7 @@
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Jay Parmar — Java Backend &amp; Full Stack Developer | IntelliJ IDEA Portfolio</title>
   <meta name="description" content="IntelliJ IDEA-inspired portfolio of Jay Parmar, Java Backend &amp; Full Stack Developer from Ahmedabad, Gujarat specializing in Java 8/17, Spring Boot, Microservices, Hibernate, Angular, Redis, Kafka, RabbitMQ, and Docker." />
   <link rel="canonical" href="https://jayparmar-dev.netlify.app/" />
@@ -85,6 +85,15 @@
         </button>
       </div>
     </header>
+
+    <!-- Optional Mobile Portrait Rotate Tip (auto-hides in landscape / desktop) -->
+    <div class="rotate-tip" id="rotateTip" role="region" aria-label="View tip">
+      <span>Rotate phone for full IntelliJ IDEA view</span>
+      <div class="rotate-tip-actions">
+        <button class="rotate-tip-btn" id="rotateFullscreenBtn" title="Fullscreen landscape view">↻ Rotate</button>
+        <button class="rotate-tip-close" id="rotateTipClose" aria-label="Dismiss tip">×</button>
+      </div>
+    </div>
 
     <!-- Main IDE Body -->
     <div class="ide-body">

@@ -600,7 +600,7 @@
 
   function buildCodeLinesHtml(file) {
     const lines = file.code.split("\n");
-    let html = `<div class="code-wrapper">`;
+    let html = `<div class="code-scroll"><div class="code-wrapper">`;
     lines.forEach((rawLine, idx) => {
       const ln = idx + 1;
       if (file.vision && file.vision[ln]) {
@@ -631,7 +631,7 @@
           <span class="code-text">${highlightLine(rawLine, file.lang, file.links)}</span>
         </div>`;
     });
-    html += `</div>`;
+    html += `</div></div>`;
     return html;
   }
 
@@ -1617,6 +1617,32 @@
       el.bottomPanel.style.height = `${Math.min(Math.max(newH, 120), window.innerHeight * 0.6)}px`;
     });
     window.addEventListener("mouseup", () => { dragging = false; });
+
+    // Mobile Rotate / Fullscreen helper
+    const rotateTip = document.getElementById("rotateTip");
+    const rotateClose = document.getElementById("rotateTipClose");
+    const rotateBtn = document.getElementById("rotateFullscreenBtn");
+    if (rotateClose && rotateTip) {
+      rotateClose.addEventListener("click", () => {
+        rotateTip.classList.add("dismissed");
+      });
+    }
+    if (rotateBtn) {
+      rotateBtn.addEventListener("click", async () => {
+        try {
+          if (document.documentElement.requestFullscreen) {
+            await document.documentElement.requestFullscreen();
+          }
+          if (screen.orientation && screen.orientation.lock) {
+            await screen.orientation.lock("landscape");
+          } else {
+            showToast("Rotate your phone", "Turn your device sideways for the full IntelliJ view.", "info");
+          }
+        } catch {
+          showToast("Rotate your phone", "Turn your device sideways for the full IntelliJ view.", "info");
+        }
+      });
+    }
 
     // Search modal events
     document.getElementById("searchEverywhereBtn").addEventListener("click", openSearchModal);
